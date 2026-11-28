@@ -1,0 +1,5 @@
+# Q20: String formatting using format() and f-string
+name = "Anupam"
+age = 20
+print("My name is {} and I am {} years old.".format(name, age))
+print(f"My name is {name} and I am {age} years old.")
